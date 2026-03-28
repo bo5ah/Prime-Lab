@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>د/ لؤه أحمد | معمل تحاليل</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --main: #2f4f4f;
+  --secondary: #6c8a89;
+  --accent: #00bfa6;
+  --bg: #f4f7f7;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Cairo', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background: rgba(47,79,79,0.95);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  z-index: 1000;
+}
+
+.logo {
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+/* Hero */
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background: linear-gradient(to right, #2f4f4f, #708090);
+  color: white;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.btn {
+  background: var(--accent);
+  padding: 12px 30px;
+  border-radius: 30px;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+section {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  width: 250px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-12px) scale(1.03);
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  background: var(--main);
+  color: white;
+}
+
+.stat h3 {
+  font-size: 30px;
+}
+
+/* Contact */
+.contact-box {
+  max-width: 500px;
+  margin: auto;
+}
+
+input, textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+/* WhatsApp */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: #25D366;
+  padding: 15px;
+  border-radius: 50%;
+  color: white;
+  text-decoration: none;
+}
+
+/* Footer */
+footer {
+  background: var(--main);
+  color: white;
+  padding: 20px;
+  font-size: 14px;
+}
+
+/* Animations */
+.fade {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 1s;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Prime Lab</div>
+<nav>
+<a href="#">الرئيسية</a>
+<a href="#services">الخدمات</a>
+<a href="#about">عن الدكتورة</a>
+<a href="#contact">تواصل</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>د/ لؤه أحمد</h1>
+<p>معمل تحاليل طبية حديث بدقة وسرعة عالية</p>
+<a href="#contact" class="btn">احجز الآن</a>
+</section>
+
+<section id="services" class="fade">
+<h2>الخدمات</h2>
+<div class="cards">
+<div class="card">تحاليل دم شاملة</div>
+<div class="card">تحاليل هرمونات</div>
+<div class="card">تحاليل سكر</div>
+<div class="card">تحاليل فيتامينات</div>
+</div>
+</section>
+
+<section class="stats">
+<div class="stat"><h3>+5000</h3><p>مريض</p></div>
+<div class="stat"><h3>+10</h3><p>سنوات خبرة</p></div>
+<div class="stat"><h3>24/7</h3><p>خدمة</p></div>
+</section>
+
+<section id="about" class="fade">
+<h2>عن الدكتورة</h2>
+<p>د/ لؤه أحمد متخصصة في التحاليل الطبية وتقدم نتائج دقيقة باستخدام أحدث الأجهزة.</p>
+</section>
+
+<section class="fade">
+<h2>آراء المرضى</h2>
+<div class="cards">
+<div class="card">⭐⭐⭐⭐⭐ خدمة ممتازة جداً</div>
+<div class="card">⭐⭐⭐⭐⭐ سرعة ودقة في النتائج</div>
+<div class="card">⭐⭐⭐⭐⭐ تعامل محترم جداً</div>
+</div>
+</section>
+
+<section id="contact" class="fade">
+<h2>تواصل</h2>
+<div class="contact-box">
+<input type="text" placeholder="اسمك">
+<input type="text" placeholder="رقمك">
+<textarea placeholder="رسالتك"></textarea>
+<button>إرسال</button>
+</div>
+</section>
+
+<a class="whatsapp" href="#">💬</a>
+
+<footer>
+<p>© 2026 جميع الحقوق محفوظة</p>
+<p>تم التصميم بواسطة MB5 | Mohamed Mohmoud</p>
+</footer>
+
+<script>
+const faders = document.querySelectorAll('.fade');
+
+window.addEventListener('scroll', () => {
+  faders.forEach(el => {
+    const top = el.getBoundingClientRect().top;
+    if(top < window.innerHeight - 100){
+      el.classList.add('show');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
